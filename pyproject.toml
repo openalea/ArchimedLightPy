@@ -1,0 +1,39 @@
+[project]
+authors = [{name = "thomasarsouze", email = "thomas.arsouze@cirad.fr"}]
+dependencies = []
+name = "ArchimedLightPy"
+requires-python = ">= 3.11"
+version = "0.1.0"
+
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling"]
+
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64", "osx-64", "osx-arm64"]
+
+[tool.pixi.dependencies]
+pyjuliacall = "*"
+
+[tool.pixi.pypi-dependencies]
+archimedlightpy = { path = ".", editable = true }
+
+[tool.pixi.tasks]
+load = "python -c \"from archimedlightpy import archimed\""
+
+[tool.pixi.feature.dev.dependencies]
+ipython = ">=9.15.0,<10"
+
+[tool.pixi.feature.dev.tasks]
+ipython = "ipython"
+
+[tool.pixi.feature.test.dependencies]
+pytest = "*"
+
+[tool.pixi.feature.test.tasks]
+test = "pytest"
+
+[tool.pixi.environments]
+dev = { features = ["dev"], solve-group = "default" }
+test = { features = ["test"], solve-group = "default" }
