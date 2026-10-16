@@ -3,7 +3,7 @@ def test_archimed():
 
     from juliacall import Main as jl
 
-    from archimedlightpy import archimed
+    from openalea.archimedlight import archimed
 
     repo_root = jl.seval('normpath(joinpath(dirname(pathof(ArchimedLight)), ".."))')
     config = str(Path(repo_root) / "example_2" / "config.yml")

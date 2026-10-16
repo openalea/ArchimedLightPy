@@ -1,62 +1,67 @@
-# ArchimedLightPy
+# openalea.archimedlight
 
-[![Actions Status][actions-badge]][actions-link]
-[![Documentation Status][rtd-badge]][rtd-link]
+[![Docs](https://readthedocs.org/projects/openalea.archimedlight/badge/?version=latest)](https://openalea.archimedlight.readthedocs.io/)
+[![Build Status](https://github.com/openalea/ArchimedLight/actions/workflows/openalea_ci.yml/badge.svg)](https://github.com/openalea/ArchimedLight/actions/workflows/openalea_ci.yml)
+[![License](https://img.shields.io/badge/License--CeCILL-C-blue)](https://www.cecill.info/licences/Licence_CeCILL-C_V1-en.html)
+[![Anaconda-Server Badge](https://anaconda.org/openalea3/openalea.archimedlight/badges/version.svg)](https://anaconda.org/openalea3/openalea.archimedlight)
 
-[![PyPI version][pypi-version]][pypi-link]
-[![Conda-Forge][conda-badge]][conda-link]
-[![PyPI platforms][pypi-platforms]][pypi-link]
+## Description
 
-[![GitHub Discussion][github-discussions-badge]][github-discussions-link]
-
-<!-- SPHINX-START -->
-
-This `Python` package is a wrapper around the `Julia` package `ArchimedLight.jl` available [here](https://github.com/ARCHIMED-platform/ArchimedLight.jl) (documentation [here](https://vezy.github.io/ArchimedLight.jl/stable/)) which is a package for computing light interception, based on the ARCHIMED model first written in JAVA. The package is designed to be used in the context of plant architecture analysis.
-
-> **Note**
->
-> This package is still in development and should be used with caution. It is meant to be a proof of concept !
+`openalea.archimedlight` is a `Python` wrapper around the `Julia` package
+`ArchimedLight.jl`, available [here](https://github.com/ARCHIMED-platform/ArchimedLight.jl)
+(documentation [here](https://vezy.github.io/ArchimedLight.jl/stable/)). It computes light
+interception, based on the ARCHIMED model first written in JAVA. The package is designed
+to be used in the context of plant architecture analysis.
 
 > **Note**
 >
-> This package is based on the implementation of the `diffeqpy` package available [here](https://github.com/SciML/diffeqpy/tree/master)
+> This package is based on the implementation of the `diffeqpy` package available
+> [here](https://github.com/SciML/diffeqpy/tree/master).
 
 ## Installation
 
-### Pixi (recommanded)
-
-[Install Pixi](https://pixi.prefix.dev/latest/installation/), then clone the `ArchimedLightPy` repo: `git clone https://github.com/openalea-incubator/ArchimedLightPy.git` and simply run:
-
-```bash
-pixi run load # will simply try to load the package
-pixi run test # will run a minmal test : https://vezy.github.io/ArchimedLight.jl/stable/getting_started/#Minimal-Run
-```
-
-### Conda / Mamba
-
-Build yourself a dedicated `conda` environment. Although it relies on `Julia`, it is not mandatory to have `Julia` installed on your machine. The package will download the `Julia` binaries for you if it can't find it.
+Although it relies on `Julia`, it is not mandatory to have `Julia` installed on your
+machine. The package will download the `Julia` binaries for you if it can't find it.
 
 ```bash
-conda create -n ArchimedLightPy python=3.12
-conda activate ArchimedLightPy
-conda add -c conda-forge xxx xxx (julia) ... # if you want to install a local version of julia in the environment
-git clone https://github.com/openalea-incubator/ArchimedLightPy.git
-cd ArchimedLightPy
-pip install -e .
+mamba create -n archimedlight -c openalea3 -c conda-forge openalea.archimedlight
+mamba activate archimedlight
 ```
 
-Then you're ready to go ! (First time you run the package, it will download the `Julia` binaries and dependancies, and pre-compile the packages, so it might take a while)
+## Usage
 
-<!-- prettier-ignore-start -->
-[actions-badge]:            https://github.com/openalea-incubator/ArchimedLightPy/workflows/CI/badge.svg
-[actions-link]:             https://github.com/openalea-incubator/ArchimedLightPy/actions
-[conda-badge]:              https://img.shields.io/conda/vn/conda-forge/ArchimedLightPy
-[github-discussions-badge]: https://img.shields.io/static/v1?label=Discussions&message=Ask&color=blue&logo=github
-[github-discussions-link]:  https://github.com/openalea-incubator/ArchimedLightPy/discussions
-[pypi-link]:                https://pypi.org/project/ArchimedLightPy/
-[pypi-platforms]:           https://img.shields.io/pypi/pyversions/ArchimedLightPy
-[pypi-version]:             https://img.shields.io/pypi/v/ArchimedLightPy
-[rtd-badge]:                https://readthedocs.org/projects/ArchimedLightPy/badge/?version=latest
-[rtd-link]:                 https://ArchimedLightPy.readthedocs.io/en/latest/?badge=latest
+A minimal example:
 
-<!-- prettier-ignore-end -->
+```python
+from openalea.archimedlight import archimed
+
+# archimed exposes the ArchimedLight.jl API, e.g.:
+# sim, meteo = archimed.read_simulation("path/to/config.yml")
+# step = archimed.run_light(sim, row)
+```
+
+See the [documentation](https://openalea.archimedlight.readthedocs.io/) for more examples.
+
+## Documentation
+
+- [Latest documentation](https://openalea.archimedlight.readthedocs.io/)
+- [API reference](https://openalea.archimedlight.readthedocs.io/en/latest/api.html)
+
+## License
+
+This project is released under the [CeCILL-C](https://www.cecill.info/licences/Licence_CeCILL-C_V1-en.html)
+license.
+
+## Contributing
+
+Please read the [Contributing](CONTRIBUTING.md) guidelines and the
+[Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Changelog
+
+See the [Changelog](CHANGELOG.md).
+
+## Citation
+
+If you use this package in a scientific publication, please cite it using the information
+in the [CITATION.cff](CITATION.cff) file.
