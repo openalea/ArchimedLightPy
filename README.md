@@ -1,13 +1,13 @@
-# openalea.archimedlightpy
+# openalea.archimedlight
 
-[![Docs](https://readthedocs.org/projects/openalea.archimedlightpy/badge/?version=latest)](https://openalea.archimedlightpy.readthedocs.io/)
-[![Build Status](https://github.com/openalea/ArchimedLightPy/actions/workflows/openalea_ci.yml/badge.svg)](https://github.com/openalea/ArchimedLightPy/actions/workflows/openalea_ci.yml)
+[![Docs](https://readthedocs.org/projects/openalea.archimedlight/badge/?version=latest)](https://archimedlightpy.readthedocs.io/)
+[![Build Status](https://github.com/openalea/ArchimedLight/actions/workflows/openalea_ci.yml/badge.svg)](https://github.com/openalea/ArchimedLight/actions/workflows/openalea_ci.yml)
 [![License](https://img.shields.io/badge/License--CeCILL-C-blue)](https://www.cecill.info/licences/Licence_CeCILL-C_V1-en.html)
-[![Anaconda-Server Badge](https://anaconda.org/openalea3/openalea.archimedlightpy/badges/version.svg)](https://anaconda.org/openalea3/openalea.archimedlightpy)
+[![Anaconda-Server Badge](https://anaconda.org/openalea3/openalea.archimedlight/badges/version.svg)](https://anaconda.org/openalea3/openalea.archimedlight)
 
 ## Description
 
-`openalea.archimedlightpy` is a `Python` wrapper around the `Julia` package
+`openalea.archimedlight` is a `Python` wrapper around the `Julia` package
 `ArchimedLight.jl`, available [here](https://github.com/ARCHIMED-platform/ArchimedLight.jl)
 (documentation [here](https://vezy.github.io/ArchimedLight.jl/stable/)). It computes light
 interception, based on the ARCHIMED model first written in JAVA. The package is designed
@@ -24,7 +24,7 @@ Although it relies on `Julia`, it is not mandatory to have `Julia` installed on 
 machine. The package will download the `Julia` binaries for you if it can't find it.
 
 ```bash
-mamba create -n archimedlight -c openalea3 -c conda-forge openalea.archimedlightpy
+mamba create -n archimedlight -c openalea3 -c conda-forge openalea.archimedlight
 mamba activate archimedlight
 ```
 
@@ -33,7 +33,7 @@ mamba activate archimedlight
 A minimal example:
 
 ```python
-from openalea.archimedlightpy import archimed
+from openalea.archimedlight import archimed
 
 # archimed exposes the ArchimedLight.jl API, e.g.:
 # sim, meteo = archimed.read_simulation("path/to/config.yml")

@@ -1,9 +1,8 @@
+from pathlib import Path
+from juliacall import Main as jl
+from openalea.archimedlight import archimed
+
 def test_archimed():
-    from pathlib import Path
-
-    from juliacall import Main as jl
-
-    from openalea.archimedlight import archimed
 
     repo_root = jl.seval('normpath(joinpath(dirname(pathof(ArchimedLight)), ".."))')
     config = str(Path(repo_root) / "example_2" / "config.yml")
