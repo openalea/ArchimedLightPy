@@ -1,6 +1,6 @@
 from pathlib import Path
 from juliacall import Main as jl
-from openalea.archimedlightpy import archimed
+from openalea.archimedlight import archimed
 
 def test_archimed():
 

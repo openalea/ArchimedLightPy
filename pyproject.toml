@@ -10,7 +10,7 @@ where = ["src"]
 include-package-data = false # force explicit declaration of data (disable automatic inclusion)
 
 [tool.setuptools.package-data]
-"openalea.archimedlightpy" = ["data/**/*"]
+"openalea.archimedlight" = ["data/**/*"]
 
 # enable dynamic version based on git tags
 [tool.setuptools_scm]
@@ -20,7 +20,7 @@ version_scheme = "guess-next-dev"
 local_scheme = "no-local-version"
 
 [project]
-name = "openalea.archimedlightpy"
+name = "openalea.archimedlight"
 authors = [{ name = "Thomas Arsouze", email = "thomas.arsouze@cirad.fr" }]
 description = "Python version of the Julia package ArchimedLight.jl for computing light interception based on the ARCHIMED model"
 readme = "README.md"
@@ -68,8 +68,8 @@ channels = ["openalea3", "conda-forge"]
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/openalea/ArchimedLightPy"
+Repository = "https://github.com/openalea/ArchimedLight"
 Homepage = "https://archimedlightpy.readthedocs.io/"
-"Bug Tracker" = "https://github.com/openalea/ArchimedLightPy/issues"
-Discussions = "https://github.com/openalea/ArchimedLightPy/discussions"
-Changelog = "https://github.com/openalea/ArchimedLightPy/releases"
+"Bug Tracker" = "https://github.com/openalea/ArchimedLight/issues"
+Discussions = "https://github.com/openalea/ArchimedLight/discussions"
+Changelog = "https://github.com/openalea/ArchimedLight/releases"
