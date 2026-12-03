@@ -1,4 +1,4 @@
-# openalea.archimedlightpy
+# openalea.archimedlight
 
 [![Docs](https://readthedocs.org/projects/openalea.archimedlight/badge/?version=latest)](https://archimedlightpy.readthedocs.io/)
 [![Build Status](https://github.com/openalea/ArchimedLight/actions/workflows/openalea_ci.yml/badge.svg)](https://github.com/openalea/ArchimedLight/actions/workflows/openalea_ci.yml)
