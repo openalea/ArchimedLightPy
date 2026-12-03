@@ -1,4 +1,4 @@
-# openalea.archimedlight
+# openalea.archimedlightpy
 
 Python wrapper around the Julia package ArchimedLight.jl for computing light
 interception based on the ARCHIMED model.

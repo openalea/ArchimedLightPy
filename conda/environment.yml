@@ -4,6 +4,7 @@ channels:
   - openalea3
 dependencies:
   - python
+  - openalea.mtg
   - pip
   - pip:
       - -e '..[test,dev,doc]'

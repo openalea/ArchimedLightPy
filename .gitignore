@@ -71,6 +71,9 @@ share/
 venv/
 .python-version
 
+# Notebooks
+.ipynb_checkpoints
+
 # Cython
 *.c
 

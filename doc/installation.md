@@ -6,7 +6,7 @@ Although it relies on `Julia`, it is not mandatory to have `Julia` installed on 
 machine. The package will download the `Julia` binaries for you if it can't find it.
 
 ```bash
-mamba create -n archimedlight -c openalea3 -c conda-forge openalea.archimedlight
+mamba create -n archimedlight -c openalea3 -c conda-forge openalea.archimedlightpy
 mamba activate archimedlight
 ```
 

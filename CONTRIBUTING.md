@@ -1,4 +1,4 @@
-# Contributing to openalea.archimedlight
+# Contributing to openalea.archimedlightpy
 
 First of all, thanks for taking the time to contribute ! All types of contributions are
 welcome, from reporting bugs to improving the documentation and the code.
@@ -28,10 +28,12 @@ to ask questions about the package.
 
 1. Fork the repository and create a dedicated branch from `main`.
 2. Install the package in development mode from the `conda/environment.yml` file:
+
    ```bash
    mamba env create -f conda/environment.yml
    mamba activate archimedlight_dev
    ```
+
 3. Add tests for your changes and make sure they pass: `pytest`.
 4. Commit your changes with a clear message and open a pull request.
 
