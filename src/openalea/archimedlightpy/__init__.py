@@ -1,4 +1,21 @@
+"""
+Copyright (c) 2026 Thomas Arsouze. All rights reserved.
+
+openalea.archimedlight: Python wrapper around the Julia package ArchimedLight.jl
+"""
+
+from __future__ import annotations
+
 import shutil
+from importlib.metadata import PackageNotFoundError, version
+
+__all__ = ["__version__"]
+
+try:
+    __version__ = version("openalea.archimedlight")
+except PackageNotFoundError:
+    # package is not installed
+    pass
 
 # juliacall must be loaded after `_ensure_julia_installed()` is run,
 # so this import is in `load_julia_packages()`
@@ -37,7 +54,6 @@ def load_julia_packages(*names):
     _ensure_julia_installed()
 
     script = """import Pkg
-    Pkg.activate(\"ArchimedLightPy\", shared=true)
     try
         import {0}
     catch e
@@ -45,10 +61,7 @@ def load_julia_packages(*names):
         Pkg.add([{1}])
         import {0}
     end
-    {0}""".format(
-        ", ".join(names),
-        ", ".join(f'"{name}"' for name in names),
-    )
+    {0}""".format(", ".join(names), ", ".join(f'"{name}"' for name in names))
 
     # Unfortunately, `seval` doesn't support multi-line strings
     # https://github.com/JuliaPy/PythonCall.jl/issues/433

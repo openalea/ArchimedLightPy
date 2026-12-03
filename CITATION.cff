@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Arsouze
+    given-names: Thomas
+    email: thomas.arsouze@cirad.fr
+title: "openalea.archimedlight"
+abstract: >-
+  Python wrapper around the Julia package ArchimedLight.jl for computing light
+  interception based on the ARCHIMED model.
+keywords:
+  - plant architecture
+  - light interception
+  - functional-structural plant model
+  - openalea
+license: CECILL-C
