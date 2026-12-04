@@ -1,10 +1,5 @@
 # openalea.archimedlightpy
 
-[![Docs](https://readthedocs.org/projects/openalea.archimedlightpy/badge/?version=latest)](https://openalea.archimedlightpy.readthedocs.io/)
-[![Build Status](https://github.com/openalea/ArchimedLightPy/actions/workflows/openalea_ci.yml/badge.svg)](https://github.com/openalea/ArchimedLightPy/actions/workflows/openalea_ci.yml)
-[![License](https://img.shields.io/badge/License--CeCILL-C-blue)](https://www.cecill.info/licences/Licence_CeCILL-C_V1-en.html)
-[![Anaconda-Server Badge](https://anaconda.org/openalea3/openalea.archimedlightpy/badges/version.svg)](https://anaconda.org/openalea3/openalea.archimedlightpy)
-
 ## Description
 
 `openalea.archimedlightpy` is a `Python` wrapper around the `Julia` package
@@ -24,8 +19,20 @@ Although it relies on `Julia`, it is not mandatory to have `Julia` installed on 
 machine. The package will download the `Julia` binaries for you if it can't find it.
 
 ```bash
-mamba create -n archimedlight -c openalea3 -c conda-forge openalea.archimedlightpy
+mamba create -n archimedlight -c conda-forge python
 mamba activate archimedlight
+mamba install -c conda-forge xxx xxx (julia)  # if you want to install a local version of julia in the environment
+git clone https://github.com/openalea/archimedlightPy.git 
+cd ArchimedLightPy
+pip install -e
+```
+
+or directly 
+
+```bash
+git clone https://github.com/openalea/archimedlightPy.git 
+cd ArchimedLightPy
+mamba env create -f environment.yaml
 ```
 
 ## Usage
