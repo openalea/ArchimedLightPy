@@ -39,7 +39,7 @@ requirements:
 
 test:
   imports:
-    - openalea.archimedlight
+    - openalea.archimedlightpy
   requires:
     {% for dep in test_deps %}
     - {{ dep }}
