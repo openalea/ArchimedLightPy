@@ -1,0 +1,8 @@
+{
+  "julia": "1.10",
+  "packages": {
+    "ArchimedLight": {
+      "uuid": "ca362a0f-208d-4994-8e0e-d922fd0d438a"
+    }
+  }
+}

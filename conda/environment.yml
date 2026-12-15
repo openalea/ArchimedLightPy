@@ -5,7 +5,6 @@ channels:
 dependencies:
   - python
   - pyjuliacall
-  - jill
   - pip
   - pip:
       - -e '..[test,dev,doc]'
