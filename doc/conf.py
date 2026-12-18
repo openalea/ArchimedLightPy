@@ -3,7 +3,7 @@ import os
 import sys
 from importlib.metadata import metadata
 
-pkg_name = "archimedlight"
+pkg_name = "archimedlightpy"
 meta = metadata("openalea." + pkg_name)
 release = meta.get("version")
 # for example take major/minor
@@ -66,7 +66,7 @@ html_theme_options = {
     "icon_links": [
         {
             "name": "GitHub",
-            "url": "https://github.com/openalea/ArchimedLight",
+            "url": "https://github.com/openalea/ArchimedLightPy",
             "icon": "fa-brands fa-github",
         },
     ],
@@ -97,7 +97,7 @@ htmlhelp_basename = pkg_name + "_documentation"
 # Add information about the github repository.
 html_context = {
     "github_user": "openalea",
-    "github_repo": "ArchimedLight",
+    "github_repo": "ArchimedLightPy",
     "github_version": "main",
     "doc_path": "doc",
 }
@@ -108,7 +108,7 @@ latex_documents = [
     (
         master_doc,
         pkg_name + ".tex",
-        "openalea.archimedlight Documentation",
+        "openalea.archimedlightpy Documentation",
         author,
         "manual",
     ),
@@ -116,7 +116,13 @@ latex_documents = [
 
 # -- Options for manual page output ---------------------------------------
 man_pages = [
-    (master_doc, "openalea.archimedlight", "openalea.archimedlight Documentation", [author], 1)
+    (
+        master_doc,
+        "openalea.archimedlightpy",
+        "openalea.archimedlightpy Documentation",
+        [author],
+        1,
+    )
 ]
 
 # -- Options for Texinfo output -------------------------------------------
@@ -124,7 +130,7 @@ texinfo_documents = [
     (
         master_doc,
         pkg_name,
-        "openalea.archimedlight Documentation",
+        "openalea.archimedlightpy Documentation",
         author,
         pkg_name,
         desc,
