@@ -35,6 +35,27 @@ cd ArchimedLightPy
 mamba env create -f environment.yaml
 ```
 
+The `Julia` binaries and the `ArchimedLight.jl` dependancy are managed with
+[`juliapkg`](https://github.com/JuliaPy/juliapkg). By default they are downloaded and
+installed automatically the first time the package is used, which can take a while
+(download + pre-compilation).
+
+Alternatively, you can install them in advance at package-install time:
+
+- with `conda`/`mamba`, they are installed automatically when the package is installed
+  (a post-link script runs `archimedlightpy-install`),
+- with `pip`, run the `archimedlightpy-install` command (or
+  `python -m openalea.archimedlightpy.install`) after installing the package:
+
+```bash
+pip install .
+archimedlightpy-install
+```
+
+This downloads `Julia` and the `ArchimedLight.jl` dependancy into the current project
+(in the `pyjuliapkg/` folder) so that later imports are fast.
+
+
 ## Usage
 
 A minimal example:
